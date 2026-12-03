@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "contacts",
+    "slug": "contacts",
+    "scheme": "contacts",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
